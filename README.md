@@ -1,75 +1,48 @@
 # Hi, I'm Robert Buttles 👋
 
-### Healthcare Technology | Business Analysis | Application Development | Data Analytics
+### Technical Business Analyst | Healthcare Systems | Implementation | Business Intelligence
 
-[Professional Portfolio](https://robertbuttles.com)
+[Portfolio Website](https://robertbuttles.com) • [LinkedIn](https://www.linkedin.com/in/robertbuttlesiii/) • [Featured Project](https://github.com/rjbuttlesiii/shiftline)
 
 ---
 
 ## About Me
 
 I'm a healthcare technology professional with over a decade of
-experience spanning business analysis, application development,
-client management, workflow automation, and business intelligence.
+experience spanning business systems analysis, application
+development, technical implementation, client management,
+and business intelligence.
 
-My background combines technical problem-solving with a deep
-understanding of healthcare operations, allowing me to translate
-complex business requirements into functional applications,
-automated processes, and actionable insights.
+My career has given me the opportunity to work across the
+entire technology lifecycle, from gathering business requirements
+and developing applications to implementing infrastructure,
+supporting production environments, and analyzing the data
+those systems generate.
 
-Throughout my career, I have worked across multiple stages of
-the technology lifecycle, including requirements gathering,
-solution design, application development, implementation,
-testing, production support, and operational reporting.
+I've spent approximately six years developing customized
+healthcare workflow applications and managing technical
+implementations, followed by a transition into business
+analysis, data analytics, and reporting automation.
 
-I enjoy understanding how systems work, identifying opportunities
-for improvement, and building solutions that make complex
-processes easier for the people using them.
+I enjoy solving complex problems, understanding how systems
+interact, and translating business needs into practical
+technical solutions.
 
 ---
 
-## Professional Background
+## Career Highlights
 
-### Application Development & Workflow Automation
-
-I spent approximately six years developing and maintaining
-healthcare workflow applications within Amtelco Intelligent
-Series, a proprietary low-code development environment.
-
-My responsibilities included:
-
-- Designing dynamic, agent-facing user interfaces
-- Developing conditional logic using Boolean expressions,
-  variables, and nested decision structures
-- Integrating SQL databases with application workflows
-- Building dynamic forms and conditional data collection processes
-- Automating physician routing and on-call provider identification
-- Implementing time-sensitive and schedule-driven business rules
-- Developing reusable templates and standardized message formats
-- Performing functional testing, debugging, and production support
-- Translating client-specific requirements into technical solutions
-
-These applications supported healthcare communication,
-after-hours answering services, provider coordination,
-and operational workflows.
-
-### Business Intelligence & Data Analytics
-
-My current work focuses on transforming healthcare operational
-data into meaningful business intelligence through SQL,
-Power BI, Excel, and automated reporting solutions.
-
-Areas of focus include:
-
-- Relational database querying and data extraction
-- Dashboard development and data visualization
-- Operational performance analysis
-- Data transformation and reconciliation
-- KPI development and monitoring
-- Reporting automation and standardization
-- Data quality assurance
-- Stakeholder collaboration and requirements gathering
-- Business process improvement
+| Accomplishment | Scale & Impact |
+|---|---|
+| Client Portfolio Management | Shared responsibility for 2,000+ accounts within a two-person team |
+| Cloud Infrastructure Migration | 72-hour cutover from on-premises hardware to a cloud-hosted environment |
+| Reporting Automation | Reduced daily reporting time from over 3 hours to 10–15 minutes |
+| Healthcare Analytics | Automated reporting across 54 acute-care facilities |
+| Workforce Analytics | Reporting and reconciliation across 19 facilities and 50+ agents |
+| Process Improvement | Reduced reporting preparation time from 60 minutes to approximately 2 minutes |
+| Reporting Operations | Maintain approximately 60 recurring monthly reports |
+| Application Development | Approximately 6 years of healthcare workflow programming |
+| Systems Implementation | End-to-end ownership from client discovery through production support |
 
 ---
 
@@ -77,26 +50,26 @@ Areas of focus include:
 
 ### [Shiftline | Healthcare Workflow & Routing Simulator](https://github.com/rjbuttlesiii/shiftline)
 
-**Status:** Functional Prototype
+**Status:** Functional Prototype  
+**Technologies:** Python, SQLite, JavaScript, HTML, CSS  
+**Testing:** 13 automated tests passing
 
-**Technologies:** Python, SQLite, JavaScript, HTML, CSS
+Shiftline is an interactive healthcare workflow simulation
+inspired by my professional experience developing healthcare
+communication and routing applications.
 
-Shiftline is an interactive workflow simulation inspired by
-my professional experience developing healthcare communication
-and routing applications.
-
-The project demonstrates how application logic, relational
-databases, and dynamic user interfaces work together to guide
-users through complex operational decisions.
+The project demonstrates how business requirements can be
+translated into executable application logic, database-driven
+decisions, and dynamic user interfaces.
 
 #### Key Features
 
-- Dynamic call screening and conditional forms
+- Dynamic screening questions and conditional forms
 - Database-driven provider scheduling
 - Automated on-call provider identification
 - Business hours, weekend, and holiday routing
 - Urgency-based decision logic
-- Automatic population of simulated dialing information
+- Simulated telecommunications routing
 - Missing and conflicting coverage detection
 - Dynamically generated message summaries
 - Interactive decision explanations
@@ -115,25 +88,24 @@ users through complex operational decisions.
 - Automated testing and debugging
 
 Shiftline is an AI-assisted educational reconstruction of
-workflow concepts I used professionally. It uses fictional
-data, independently implemented demonstration logic, and
-simulated operational scenarios.
+workflow concepts from my professional experience. It uses
+fictional data and independently designed demonstration scenarios.
 
 No proprietary client applications, confidential business
 information, or protected health information are included.
+
+[Explore the Repository →](https://github.com/rjbuttlesiii/shiftline)
 
 ---
 
 ### Healthcare Analytics | SQL & Business Intelligence
 
-**Status:** Planned
-
+**Status:** Planned  
 **Technologies:** SQL Server, T-SQL, Python, Power BI, Power Query
 
-A collection of healthcare analytics projects designed to
-demonstrate the complete reporting lifecycle, from raw data
-extraction and transformation through visualization and
-business recommendations.
+A healthcare analytics project designed to demonstrate the
+complete reporting lifecycle, from raw data extraction and
+transformation through visualization and business recommendations.
 
 #### Planned Features
 
@@ -142,14 +114,14 @@ business recommendations.
 - Referral volume and trend analysis
 - Facility-level performance reporting
 - SQL joins, CTEs, and window functions
-- Automated data validation
+- Automated data validation and reconciliation
 - Python-based reporting automation
 - Interactive Power BI dashboards
 - Operational KPI monitoring
 
-The objective is to demonstrate how healthcare organizations
-can use data to identify trends, improve operational visibility,
-and support informed decision-making.
+The project will demonstrate how healthcare organizations
+can leverage operational data to identify trends, improve
+visibility, and support informed decision-making.
 
 ---
 
@@ -163,15 +135,14 @@ information organization.
 
 The concept explores how artificial intelligence and visual
 interfaces can help users manage multiple interconnected
-thoughts without losing the context of their original
-conversation.
+thoughts while preserving conversational context.
 
 #### Proposed Features
 
 - Branching conversations
 - Intelligent topic identification
 - Interconnected conversation nodes
-- Interactive visual workspace
+- Interactive infinite canvas
 - Context-aware AI assistance
 - Independent conversation threads
 - Visual knowledge mapping
@@ -179,6 +150,126 @@ conversation.
 The project is inspired by the challenges of organizing
 complex and rapidly evolving ideas within traditional
 linear chat interfaces.
+
+---
+
+## Professional Experience
+
+### Business Analysis & Business Intelligence
+
+My current work focuses on transforming healthcare operational
+data into actionable business intelligence using SQL Server,
+Power BI, Power Query, and Excel.
+
+I collaborate with operational, workforce management, and
+financial stakeholders to define reporting requirements,
+develop performance metrics, investigate discrepancies,
+and automate recurring business processes.
+
+**Areas of responsibility**
+
+- Advanced SQL querying and relational data analysis
+- Power BI dashboard development
+- Data modeling and DAX calculations
+- Reporting automation and standardization
+- Data transformation and reconciliation
+- Healthcare operational analytics
+- Workforce and productivity reporting
+- Financial and Procure-to-Pay reporting
+- KPI development and performance monitoring
+- Business requirements gathering
+- Data quality assurance and validation
+
+---
+
+### Application Development & Systems Implementation
+
+During my time in healthcare client management, I assumed
+primary ownership of technical implementations following
+the initial sales and project management handoff.
+
+I worked directly with physicians, practice managers,
+hospital administrators, and executive stakeholders to
+translate operational requirements into functional
+healthcare applications.
+
+My development experience primarily involved Amtelco
+Intelligent Series, a proprietary low-code application
+development environment.
+
+**Areas of responsibility**
+
+- Client discovery and requirements elicitation
+- Business and functional requirements documentation
+- Application architecture and workflow design
+- Dynamic user interface development
+- Boolean logic, variables, and conditional branching
+- SQL database integration
+- Automated provider routing and escalation workflows
+- Dynamic forms and message generation
+- Functional testing and peer validation
+- Go-live coordination and implementation
+- Production troubleshooting and maintenance
+- Legacy application modernization
+
+---
+
+### Cloud Migration & Telecommunications
+
+I participated in the migration of a healthcare client
+portfolio from an on-premises Amtelco infrastructure to
+a cloud-hosted environment.
+
+Working alongside one colleague, I helped execute a
+72-hour cutover involving client account configurations,
+employee access, telecommunications routing, and
+production validation.
+
+I also contributed to a separate application modernization
+initiative involving the conversion of legacy accounts,
+scripts, and scheduled actions to Amtelco Intelligent Series.
+
+**Areas of experience**
+
+- On-premises to cloud-hosted infrastructure migration
+- Remote Desktop Protocol (RDP) configuration
+- Individualized employee environment deployment
+- Telecommunications configuration and troubleshooting
+- Direct Inward Dialing (DID)
+- Automatic Number Identification (ANI)
+- Call forwarding and endpoint configuration
+- Application and telephony integration
+- Production incident management
+- Vendor coordination and technical escalation
+- Business continuity support
+- Legacy application migration
+
+---
+
+### Client Success & Solutions Consulting
+
+As part of a two-person Client Management team, I shared
+responsibility for a portfolio of more than 2,000 client
+accounts while serving as the primary point of contact
+for multiple large healthcare organizations.
+
+My responsibilities extended across technical consulting,
+implementation, relationship management, product adoption,
+and ongoing operational support.
+
+**Areas of responsibility**
+
+- Enterprise client relationship management
+- Technical discovery and solution design
+- Client onboarding and implementation
+- Live software demonstrations
+- Consultative selling and product adoption
+- Secure messaging solution recommendations
+- Executive and physician stakeholder engagement
+- Employee and supervisor training
+- Technical documentation and knowledge transfer
+- Production issue resolution
+- Cross-functional collaboration
 
 ---
 
@@ -191,47 +282,35 @@ linear chat interfaces.
 | Data Analytics | Excel, PivotTables, Data Transformation, Data Validation |
 | Application Development | Amtelco Intelligent Series, Low-Code Development |
 | Programming Concepts | Boolean Logic, Variables, Conditional Branching, Algorithms |
-| Workflow Automation | Business Rules, Dynamic Forms, Schedule-Based Routing |
-| Testing & Quality Assurance | Functional Testing, Debugging, Data Reconciliation |
-| Enterprise Systems | ServiceNow, SharePoint, Verint, UKG |
+| Workflow Automation | Business Rules, Dynamic Forms, Scheduling, Automated Routing |
+| Cloud & Infrastructure | Hosted Cloud Environments, RDP, Systems Migration |
+| Telecommunications | DID, ANI, Call Routing, Endpoints, Call Forwarding |
+| Systems Analysis | Requirements Engineering, Process Mapping, Functional Specifications |
+| Quality Assurance | Functional Testing, Peer Testing, Debugging, Reconciliation |
+| Enterprise Systems | ServiceNow, SharePoint, Verint, UKG, Zoho CRM |
 | Development Tools | GitHub, Visual Studio Code, Azure Data Studio |
 | Developing Skills | Python, JavaScript, SQLite, Oracle SQL, API Integration |
 
 ---
 
-## Areas of Expertise
+## Core Competencies
 
-- Healthcare Technology & Operations
+- Technical Business Analysis
+- Healthcare Information Technology
 - Business Systems Analysis
-- Application Configuration & Development
-- Business Requirements Gathering
-- Workflow Design & Automation
-- Business Intelligence & Reporting
-- Relational Database Querying
+- Application Development and Configuration
 - Systems Implementation
-- Client Relationship Management
-- Technical Troubleshooting
-- Data Quality & Validation
-- Cross-Functional Collaboration
+- Business Intelligence and Analytics
+- Requirements Engineering
+- Workflow Design and Automation
+- Database Integration
+- Systems Migration and Modernization
+- Technical Account Management
+- Solutions Consulting
+- Production Support and Incident Resolution
+- Stakeholder Engagement
+- Technical Training and Documentation
 - Continuous Process Improvement
-
----
-
-## Currently Learning
-
-I am actively expanding my technical skill set through
-formal education, independent study, and hands-on projects.
-
-- Python application development and automation
-- JavaScript and interactive web applications
-- Oracle SQL
-- Oracle Enterprise Performance Management
-- Oracle Smart View for Office
-- REST APIs and systems integration
-- Microsoft Azure data services
-- Software engineering fundamentals
-- Artificial intelligence and LLM integration
-- Git and version control
 
 ---
 
@@ -244,12 +323,34 @@ formal education, independent study, and hands-on projects.
 Associate of Science in Computer Science  
 Starting Spring 2027
 
+**SUNY Adirondack**
+
+Mechanical Engineering Coursework
+
 ### Microsoft Training & Certification Preparation
 
 | Program | Status |
 |---|---|
-| DP-080 - Querying Data with Microsoft Transact-SQL | Completed Training |
-| DP-900 - Microsoft Azure Data Fundamentals | In Progress |
+| DP-080 — Querying Data with Microsoft Transact-SQL | Training Completed |
+| DP-900 — Microsoft Azure Data Fundamentals | Certification Preparation |
+
+---
+
+## Currently Learning
+
+I am actively expanding my technical capabilities through
+formal education, independent study, and hands-on development.
+
+- Python application development and automation
+- JavaScript and interactive web applications
+- Oracle SQL
+- Oracle Enterprise Performance Management
+- Oracle Smart View for Office
+- REST APIs and systems integration
+- Microsoft Azure data services
+- Software engineering fundamentals
+- Artificial intelligence and LLM integration
+- Git and version control
 
 ---
 
@@ -265,28 +366,26 @@ I am particularly interested in opportunities involving:
 - Solutions Engineering
 - Implementation Consulting
 - Technical Account Management
-- Workflow Automation
+- Systems Integration
 - Healthcare Technology Innovation
-
-I enjoy working at the intersection of technology,
-business operations, and people, particularly where
-technical solutions can simplify complex processes
-and improve the user experience.
 
 ---
 
 ## My Approach to Technology
 
-Technology is most valuable when it solves a real problem.
+I believe the most effective technical solutions begin
+with a thorough understanding of the business problem.
 
-My approach begins with understanding the people, processes,
-and business requirements behind a challenge. From there,
-I focus on developing practical, maintainable solutions
-that improve efficiency, accuracy, and usability.
+My experience has allowed me to work with the people who
+use healthcare systems, develop the applications that
+support their workflows, maintain the infrastructure
+behind those applications, and analyze the operational
+data they generate.
 
-My experience developing applications, supporting clients,
-and analyzing operational data allows me to approach
-problems from both a technical and business perspective.
+That perspective influences how I approach every project,
+from gathering requirements and designing solutions to
+validating results and identifying opportunities for
+continuous improvement.
 
 ---
 
@@ -300,8 +399,10 @@ development, business intelligence, and process improvement.
 
 **Portfolio:** [robertbuttles.com](https://robertbuttles.com)
 
+**LinkedIn:** [Robert Buttles](https://www.linkedin.com/in/robertbuttlesiii/)
+
 **GitHub:** [github.com/rjbuttlesiii](https://github.com/rjbuttlesiii)
 
 ---
 
-*Healthcare Technology • Application Development • Business Intelligence • Continuous Learning*
+*Healthcare Technology • Systems Implementation • Application Development • Business Intelligence*
