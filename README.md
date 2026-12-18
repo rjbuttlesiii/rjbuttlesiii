@@ -75,7 +75,7 @@ Areas of focus include:
 
 ## Featured Projects
 
-### Shiftline | Healthcare Workflow & Routing Simulator
+### [Shiftline | Healthcare Workflow & Routing Simulator](https://github.com/rjbuttlesiii/shiftline)
 
 **Status:** Functional Prototype
 
